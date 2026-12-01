@@ -11,5 +11,8 @@ jobs:
     steps:
       - name: Run WorkBuddy rewards
         shell: cmd
+        env:
+          WORKBUDDY_AUTH_FILE: "C:\Users\Administrator\AppData\Local\CodeBuddyExtension\Data\Public\auth\workbuddy-desktop.info"
+          WORKBUDDY_EXE: "C:\Program Files\WorkBuddy\WorkBuddy.exe"
         run: |
           "C:\Users\Administrator\.workbuddy\binaries\python\versions\3.13.12\python.exe" "C:\Users\Administrator\.workbuddy\skills\workbuddy-reward-helper\scripts\main.py" all
