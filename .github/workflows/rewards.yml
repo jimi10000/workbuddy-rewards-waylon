@@ -10,5 +10,6 @@ jobs:
     runs-on: self-hosted
     steps:
       - name: Run WorkBuddy rewards
+        shell: cmd
         run: |
-          & "C:/Users/Administrator/.workbuddy/binaries/python/versions/3.13.12/python.exe" "C:/Users/Administrator/.workbuddy/skills/workbuddy-reward-helper/scripts/main.py" all
+          "C:\Users\Administrator\.workbuddy\binaries\python\versions\3.13.12\python.exe" "C:\Users\Administrator\.workbuddy\skills\workbuddy-reward-helper\scripts\main.py" all
