@@ -1,0 +1,19 @@
+name: WorkBuddy Daily Rewards
+
+on:
+  schedule:
+    - cron: "0 1,5,10,14 * * *"
+  workflow_dispatch:
+
+jobs:
+  rewards:
+    runs-on: self-hosted
+    steps:
+      - uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run WorkBuddy rewards
+        working-directory: scripts
+        run: python main.py all
