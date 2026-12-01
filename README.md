@@ -36,3 +36,4 @@ python scripts/main.py schedule --from 09:30 --to 18:30   # 按开机时段推�
 ## 许可
 
 MIT。凭据解密改编自 `88lin/workbuddy-auto-signin`（MIT），原始声明见 `LICENSE`。
+# sync
