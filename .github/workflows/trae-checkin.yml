@@ -1,0 +1,15 @@
+name: Trae CN Daily Checkin
+on:
+  schedule:
+    - cron: "0 2,8,14,20 * * *"
+  workflow_dispatch:
+jobs:
+  checkin:
+    runs-on: self-hosted
+    steps:
+      - name: Run Trae CN checkin
+        shell: cmd
+        env:
+          TRAE_STORAGE: "C:\Users\Administrator\AppData\Roaming\Trae CN\User\globalStorage\storage.json"
+        run: |
+          "C:\Users\Administrator\.workbuddy\binaries\python\versions\3.13.12\python.exe" "C:\Users\Administrator\.workbuddy\skills\trae-cn-reward-helper\scripts\trae_checkin.py"
