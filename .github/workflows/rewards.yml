@@ -9,11 +9,6 @@ jobs:
   rewards:
     runs-on: self-hosted
     steps:
-      - uses: actions/checkout@v4
-      - name: Set up Python
-        uses: actions/setup-python@v5
-        with:
-          python-version: "3.12"
       - name: Run WorkBuddy rewards
-        working-directory: scripts
-        run: python main.py all
+        run: |
+          & "C:/Users/Administrator/.workbuddy/binaries/python/versions/3.13.12/python.exe" "C:/Users/Administrator/.workbuddy/skills/workbuddy-reward-helper/scripts/main.py" all
